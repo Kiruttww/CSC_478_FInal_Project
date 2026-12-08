@@ -1,0 +1,16 @@
+# Environment variables (secrets, API keys)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+final/
+.final/
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Node.js dependencies (just in case)
+node_modules/
