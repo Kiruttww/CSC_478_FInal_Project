@@ -1,0 +1,50 @@
+[
+  {
+    "page": 1,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat, hopping joyfully through the meadow towards her grandmother\u2019s house, a lush green meadow with grass and wildflowers",
+    "scene_text": "Mira hopped through the green meadow to visit her grandmother."
+  },
+  {
+    "page": 2,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat, dark clouds gathering overhead, followed by heavy raindrops falling from the sky, a lush green meadow with grass and wildflowers",
+    "scene_text": "Dark clouds rolled in, and soon the rain came down hard."
+  },
+  {
+    "page": 3,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat, Mira sitting alone under a tree, shivering due to the sudden rainstorm, a lush green meadow with grass and wildflowers",
+    "scene_text": "Mira got lost and sat down under a tree, shivering."
+  },
+  {
+    "page": 4,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat and big brown bear wearing a floppy green hat, Bram finding Mira under a tree, leading her to his cave with a friendly gesture, a lush green meadow with grass and wildflowers",
+    "scene_text": "Bram found her there and led her to his warm cave."
+  },
+  {
+    "page": 5,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat and big brown bear wearing a floppy green hat, Mira and Bram sitting comfortably inside Bram\u2019s cave, watching the rain outside, a cave",
+    "scene_text": "They sat together and watched the rain."
+  },
+  {
+    "page": 6,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat and big brown bear wearing a floppy green hat, sunrise, followed by a beautiful rainbow appearing above the green meadow, a meadow",
+    "scene_text": "The sun came out, and a rainbow appeared over the meadow."
+  },
+  {
+    "page": 7,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat and big brown bear wearing a floppy green hat, Bram walking Mira back to her grandmother\u2019s house, guiding her safely through the rain, a house",
+    "scene_text": "Bram walked Mira the rest of the way to her grandmother\u2019s house."
+  },
+  {
+    "page": 8,
+    "seed": 42,
+    "prompt": "children's book watercolor illustration, small gray rabbit wearing a bright yellow raincoat and big brown bear wearing a floppy green hat, Mira and Bram waving goodbye to each other as they reach their destination, a house",
+    "scene_text": "The two friends waved goodbye."
+  }
+]
