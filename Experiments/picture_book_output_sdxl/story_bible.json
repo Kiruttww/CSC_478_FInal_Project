@@ -2,35 +2,23 @@
   "characters": [
     {
       "name": "Mira",
-      "description": "small gray rabbit wearing a bright yellow raincoat"
+      "description": "small gray rabbit with a bright yellow raincoat"
     },
     {
       "name": "Bram",
-      "description": "big brown bear wearing a floppy green hat"
+      "description": "big brown bear with a floppy green hat"
     }
   ],
   "settings": [
     {
       "name": "green meadow",
-      "description": "a lush green meadow with grass and wildflowers"
-    },
-    {
-      "name": "cave",
-      "description": "a cave"
-    },
-    {
-      "name": "meadow",
-      "description": "a meadow"
-    },
-    {
-      "name": "house",
-      "description": "a house"
+      "description": "lush green grass with wildflowers and trees"
     }
   ],
   "scenes": [
     {
       "text": "Mira hopped through the green meadow to visit her grandmother.",
-      "action": "hopping joyfully through the meadow towards her grandmother\u2019s house",
+      "action": "hopping through the meadow in the afternoon sunshine",
       "characters": [
         "Mira"
       ],
@@ -38,15 +26,13 @@
     },
     {
       "text": "Dark clouds rolled in, and soon the rain came down hard.",
-      "action": "dark clouds gathering overhead, followed by heavy raindrops falling from the sky",
-      "characters": [
-        "Mira"
-      ],
+      "action": "dark clouds rolling in, heavy rain falling",
+      "characters": [],
       "setting": "green meadow"
     },
     {
       "text": "Mira got lost and sat down under a tree, shivering.",
-      "action": "Mira sitting alone under a tree, shivering due to the sudden rainstorm",
+      "action": "sitting shivering under a tree in the rain",
       "characters": [
         "Mira"
       ],
@@ -54,7 +40,7 @@
     },
     {
       "text": "Bram found her there and led her to his warm cave.",
-      "action": "Bram finding Mira under a tree, leading her to his cave with a friendly gesture",
+      "action": "the bear finding the rabbit and leading her to his cave",
       "characters": [
         "Mira",
         "Bram"
@@ -62,40 +48,28 @@
       "setting": "green meadow"
     },
     {
-      "text": "They sat together and watched the rain.",
-      "action": "Mira and Bram sitting comfortably inside Bram\u2019s cave, watching the rain outside",
-      "characters": [
-        "Mira",
-        "Bram"
-      ],
-      "setting": "cave"
+      "text": "When the sun came out, a rainbow appeared over the meadow.",
+      "action": "sun coming out, rainbow appearing over the meadow",
+      "characters": [],
+      "setting": "green meadow"
     },
     {
-      "text": "The sun came out, and a rainbow appeared over the meadow.",
-      "action": "sunrise, followed by a beautiful rainbow appearing above the green meadow",
+      "text": "Bram walked Mira the rest of the way to her grandmother's house.",
+      "action": "the bear walking the rabbit to her grandmother's house",
       "characters": [
         "Mira",
         "Bram"
       ],
-      "setting": "meadow"
-    },
-    {
-      "text": "Bram walked Mira the rest of the way to her grandmother\u2019s house.",
-      "action": "Bram walking Mira back to her grandmother\u2019s house, guiding her safely through the rain",
-      "characters": [
-        "Mira",
-        "Bram"
-      ],
-      "setting": "house"
+      "setting": "green meadow"
     },
     {
       "text": "The two friends waved goodbye.",
-      "action": "Mira and Bram waving goodbye to each other as they reach their destination",
+      "action": "friends waving goodbye",
       "characters": [
         "Mira",
         "Bram"
       ],
-      "setting": "house"
+      "setting": "green meadow"
     }
   ]
 }
