@@ -1,0 +1,249 @@
+{
+  "characters": [
+    {
+      "name": "Timo",
+      "description": "a little green turtle with a red scarf"
+    },
+    {
+      "name": "Lila",
+      "description": "a blue bird with bright eyes"
+    }
+  ],
+  "settings": [
+    {
+      "name": "the riverbank",
+      "description": "a shoreline with a strong current and stepping stones leading upstream"
+    },
+    {
+      "name": "the other shore",
+      "description": "the opposite bank of the river, where Timo delivers the flower"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "text": "Timo was a little green turtle with a red scarf. He needed to deliver a flower to a friend across the river.",
+      "characters": [
+        "Timo"
+      ],
+      "setting": "the riverbank",
+      "moment": "at the beginning",
+      "must_show": [
+        "green turtle",
+        "red scarf",
+        "river in background"
+      ]
+    },
+    {
+      "id": 2,
+      "text": "At the riverbank, the current was too strong for him to swim.",
+      "characters": [
+        "Timo"
+      ],
+      "setting": "the riverbank",
+      "moment": "before crossing",
+      "must_show": [
+        "strong current",
+        "stepping stones visible",
+        "turtle looking worried"
+      ]
+    },
+    {
+      "id": 3,
+      "text": "A blue bird named Lila noticed him looking worried.",
+      "characters": [
+        "Lila",
+        "Timo"
+      ],
+      "setting": "the riverbank",
+      "moment": "after noticing",
+      "must_show": [
+        "blue bird",
+        "turtle looking worried",
+        "bird observing from above"
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Lila searched upstream and found a safe crossing made of stepping stones.",
+      "characters": [
+        "Lila"
+      ],
+      "setting": "the riverbank",
+      "moment": "during search",
+      "must_show": [
+        "blue bird flying upstream",
+        "stepping stones visible",
+        "upstream path"
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Timo followed her directions, carefully moving from stone to stone.",
+      "characters": [
+        "Timo",
+        "Lila"
+      ],
+      "setting": "the riverbank",
+      "moment": "during crossing",
+      "must_show": [
+        "turtle moving step by step",
+        "stepping stones",
+        "bird watching from above"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "He nearly slipped, but Lila encouraged him from above.",
+      "characters": [
+        "Timo",
+        "Lila"
+      ],
+      "setting": "the riverbank",
+      "moment": "during crossing",
+      "must_show": [
+        "turtle nearly slipping",
+        "bird encouraging with wing",
+        "stepping stone imbalance"
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Timo reached the other shore and proudly delivered the flower to his friend.",
+      "characters": [
+        "Timo"
+      ],
+      "setting": "the other shore",
+      "moment": "after crossing",
+      "must_show": [
+        "turtle on opposite bank",
+        "flower in hand",
+        "friend in background"
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Lila circled above him as the sun set.",
+      "characters": [
+        "Lila"
+      ],
+      "setting": "the other shore",
+      "moment": "at sunset",
+      "must_show": [
+        "blue bird circling",
+        "sunset sky",
+        "turtle standing proudly"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "event_ids": [
+        1
+      ],
+      "title": "Timo at the riverbank",
+      "visual": "A little green turtle with a red scarf stands at the riverbank, looking toward the river with a flower in hand, with the river in the background.",
+      "characters": [
+        "Timo"
+      ],
+      "setting": "the riverbank",
+      "must_show": [
+        "green turtle",
+        "red scarf",
+        "river in background"
+      ],
+      "composition": "Timo is centered, facing the river, with the river stretching behind him"
+    },
+    {
+      "event_ids": [
+        2,
+        3
+      ],
+      "title": "Timo looks worried at the strong current",
+      "visual": "Timo stands on the riverbank, looking worried as a strong current flows beneath him, with stepping stones visible in the distance upstream, and a blue bird perched on a branch above observing.",
+      "characters": [
+        "Timo",
+        "Lila"
+      ],
+      "setting": "the riverbank",
+      "must_show": [
+        "strong current",
+        "stepping stones visible",
+        "turtle looking worried",
+        "bird observing from above"
+      ],
+      "composition": "Timo is in the foreground, Lila is in the background above, stepping stones are in the distance"
+    },
+    {
+      "event_ids": [
+        4
+      ],
+      "title": "Lila searches upstream",
+      "visual": "A blue bird flies upstream, scanning the riverbank, with stepping stones clearly visible along the path, and the current flowing strongly behind.",
+      "characters": [
+        "Lila"
+      ],
+      "setting": "the riverbank",
+      "must_show": [
+        "blue bird flying upstream",
+        "stepping stones visible",
+        "upstream path"
+      ],
+      "composition": "Lila is in mid-flight, flying toward the upstream stones, with stones and river in the background"
+    },
+    {
+      "event_ids": [
+        5,
+        6
+      ],
+      "title": "Timo crosses the stepping stones with encouragement",
+      "visual": "Timo carefully moves from stepping stone to stepping stone, nearly slipping on one, while a blue bird watches from above and gently raises a wing to encourage him.",
+      "characters": [
+        "Timo",
+        "Lila"
+      ],
+      "setting": "the riverbank",
+      "must_show": [
+        "turtle moving step by step",
+        "stepping stones",
+        "bird encouraging with wing",
+        "stepping stone imbalance"
+      ],
+      "composition": "Timo is in the foreground, stepping carefully, Lila is above, slightly to the left"
+    },
+    {
+      "event_ids": [
+        7
+      ],
+      "title": "Timo delivers the flower to his friend",
+      "visual": "Timo stands on the other shore, proudly holding a flower, with a friend in the background on the opposite bank of the river.",
+      "characters": [
+        "Timo"
+      ],
+      "setting": "the other shore",
+      "must_show": [
+        "turtle on opposite bank",
+        "flower in hand",
+        "friend in background"
+      ],
+      "composition": "Timo is centered, holding the flower, friend is in the background to the right"
+    },
+    {
+      "event_ids": [
+        8
+      ],
+      "title": "Lila circles above at sunset",
+      "visual": "A blue bird circles above the turtle on the other shore as the sky turns orange and purple at sunset.",
+      "characters": [
+        "Lila"
+      ],
+      "setting": "the other shore",
+      "must_show": [
+        "blue bird circling",
+        "sunset sky",
+        "turtle standing proudly"
+      ],
+      "composition": "Lila is in the sky above, turtle is centered below, sunset sky fills the background"
+    }
+  ]
+}
